@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
-const links=[['About','/about'],['Institutional Solutions','/institutional-training'],['Partnerships','/partnerships'],['Capabilities','/programmes'],['Mentors','/mentors'],['Resources','/resources']]
+const links=[['About','/about'],['Institutional Solutions','/institutional-training'],['Partnerships','/partnerships'],['Capabilities','/programmes'],['Specialist Network','/mentors'],['Resources','/resources']]
 export function Layout(){
  const [open,setOpen]=useState(false)
  return <>
