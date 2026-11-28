@@ -1,9 +1,10 @@
 import { Link, Route, Routes } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, BookOpen, Building2, CheckCircle2, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow } from 'lucide-react'
+import type { ReactNode } from 'react'
+import { ArrowRight, ArrowUpRight, BookOpen, Building2, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow } from 'lucide-react'
 import { Layout } from './components/Layout'
 import { domains, programmes } from './data'
 
-function ButtonLink({ to, children, secondary = false }: { to: string; children: React.ReactNode; secondary?: boolean }) {
+function ButtonLink({ to, children, secondary = false }: { to: string; children: ReactNode; secondary?: boolean }) {
   return <Link className={secondary ? 'button button-outline' : 'button'} to={to}>{children}<ArrowUpRight size={17} /></Link>
 }
 
