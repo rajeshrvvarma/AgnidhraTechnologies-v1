@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link, Route, Routes } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, BookOpen, Building2, Check, ChevronRight, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow, Target, ClipboardCheck, Presentation, Handshake, Code2, Database, Cloud, Menu } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, Building2, Check, ChevronRight, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow, ClipboardCheck, Presentation, Code2, Database, Cloud } from 'lucide-react'
 import { Layout } from './components/Layout'
 import { domains, programmes, deliveryModels } from './data'
 
