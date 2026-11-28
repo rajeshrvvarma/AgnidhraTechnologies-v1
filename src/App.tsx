@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link, Route, Routes } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, BookOpen, Building2, Check, ChevronRight, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow, ClipboardCheck, Presentation, Code2, Database, Cloud } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, Building2, Check, GraduationCap, Laptop, Network, ShieldCheck, Users, Workflow, ClipboardCheck, Presentation, Code2, Database, Cloud } from 'lucide-react'
 import { Layout } from './components/Layout'
 import { domains, programmes, deliveryModels } from './data'
 
@@ -11,7 +11,7 @@ function Eyebrow({children, light=false}:{children:ReactNode;light?:boolean}) { 
 function PageHero({eyebrow,title,lead}:{eyebrow:string;title:string;lead:string}) {
  return <section className="page-hero"><div className="container"><Eyebrow>{eyebrow}</Eyebrow><h1>{title}</h1><p>{lead}</p></div></section>
 }
-function SectionIntro({eyebrow,title,copy}:{eyebrow:string;title:string;copy:string}) {
+function SectionIntro({eyebrow,title,copy}:{eyebrow:string;title:ReactNode;copy:string}) {
  return <div className="section-heading"><div><Eyebrow>{eyebrow}</Eyebrow><h2>{title}</h2></div><p>{copy}</p></div>
 }
 function ContactStrip({title='Have a training requirement?',copy='Tell us about your learners, timeline and expected outcomes. We can help shape the right programme.'}:{title?:string;copy?:string}) {
