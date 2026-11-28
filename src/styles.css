@@ -201,3 +201,28 @@ h1,h2,h3,h4,p{margin-top:0}
  .delivery-grid{grid-template-columns:1fr}
  .form-heading{align-items:flex-start;flex-direction:column;gap:6px}
 }
+
+/* Agnidhra typography system: exactly three readable text sizes */
+:root {
+  --type-main: 52px;
+  --type-heading: 24px;
+  --type-small: 15px;
+}
+body, body * {
+  font-size: var(--type-small) !important;
+}
+.hero h1,
+.page-hero h1 {
+  font-size: var(--type-main) !important;
+  line-height: 1.12;
+}
+h2, h3, h4,
+.visual-core span {
+  font-size: var(--type-heading) !important;
+  line-height: 1.25;
+}
+@media (max-width: 700px) {
+  :root {
+    --type-main: 42px;
+  }
+}
